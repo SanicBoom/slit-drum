@@ -1,0 +1,14 @@
+{
+  "name": "slit-drum",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "medm_v1_rr1_sum": "LogDrumHi_MedM_v1_rr1_Sum.wav",
+    "medm_v1_rr1_sum_1": "LogDrumLo_MedM_v1_rr1_Sum.wav",
+    "medm_v2_rr1_sum": "LogDrumHi_MedM_v2_rr1_Sum.wav",
+    "medm_v2_rr1_sum_1": "LogDrumLo_MedM_v2_rr1_Sum.wav",
+    "medm_v3_rr1_sum": "LogDrumHi_MedM_v3_rr1_Sum.wav",
+    "medm_v3_rr1_sum_1": "LogDrumLo_MedM_v3_rr1_Sum.wav"
+  }
+}
